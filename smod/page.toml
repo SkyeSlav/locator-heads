@@ -9,3 +9,7 @@ Commands: `/lh` and `/locatorheads`. Settings are grouped into Display, Compass,
 categories = ["utility"]
 homepage = "https://github.com/SkyeSlav/locator-heads"
 issues = "https://github.com/SkyeSlav/locator-heads/issues"
+
+[[screenshots]]
+path = "page/locator-heads.jpg"
+caption = "Player heads on the locator bar above the hotbar"
