@@ -24,7 +24,7 @@ build is the `.smod` below — the old `.hnmod` is frozen at 1.0.0, see
 [Legacy (.hnmod)](#legacy-hnmod).
 
 > **Releases:** grab the ready-built file from the [latest release](https://github.com/SkyeSlav/locator-heads/releases/latest) — no build needed. 
-`locator_heads-1.1.1.smod` is the Sunrise native build (SDK `814d486a`,
+`locator_heads-1.1.2.smod` is the Sunrise native build (SDK `814d486a`,
 game 26.3). It loads on Starling 0.9.1.
 
 - **Heads replace the dots** — no dot shows under a head, at any distance. Heads slide along the bar as you turn and shrink with distance the same way vanilla 
@@ -40,11 +40,11 @@ The `.smod` draws the heads with the Sunrise API (no mixins): the vanilla bar st
 
 ## Install
 
-### Sunrise (`.smod`, 1.1.1)
+### Sunrise (`.smod`, 1.1.2)
 
 Targets Starling; also compatible with Sunrise (Starling's upstream).
 
-Download `locator_heads-1.1.1.smod` from the
+Download `locator_heads-1.1.2.smod` from the
 [latest release](https://github.com/SkyeSlav/locator-heads/releases/latest),
 then install it in the Sunrise launcher: Mods > Installed > Add from
 source > Local `.smod` file. Or copy it into the instance's
@@ -62,7 +62,7 @@ Build it from this repo if you want (needs Rust 1.99+ and the
 `cargo sunrise-mod` tool; the tool fetches the pinned SDK itself):
 
 ```sh
-cd smod && cargo sunrise-mod build   # target/sunrise-mod/locator_heads-1.1.1.smod
+cd smod && cargo sunrise-mod build   # target/sunrise-mod/locator_heads-1.1.2.smod
 ```
 
 ## Commands
@@ -95,7 +95,7 @@ The settings page (Options > Mods > Locator Heads) has the same settings, groupe
 
 ## Layout
 
-- `smod/`: the 1.1.1 native `.smod` (Rust crate on the Sunrise mod API):
+- `smod/`: the 1.1.2 native `.smod` (Rust crate on the Sunrise mod API):
   `src/engine.rs` is the shared logic with its unit tests,
   `src/lib.rs` the hooks.
 - `mixins/locator_heads/`: the frozen 1.0.0 mixin build — the mod's own
