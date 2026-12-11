@@ -11,7 +11,7 @@
   <a href="https://github.com/SkyeSlav/locator-heads/stargazers"><img src="https://img.shields.io/github/stars/SkyeSlav/locator-heads" alt="Stars"></a>
   <a href="https://github.com/SkyeSlav/locator-heads/releases/latest"><img src="https://img.shields.io/github/downloads/SkyeSlav/locator-heads/total" alt="Downloads"></a>
   <a href="https://github.com/SkyeSlav/locator-heads"><img src="https://img.shields.io/github/languages/top/SkyeSlav/locator-heads" alt="Top language"></a>
-  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-0.9.1-1f1e48" alt="Built for Starling 0.9.1"></a>
+  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-0.9.2-1f1e48" alt="Built for Starling 0.9.2"></a>
 </p>
 
 Player heads on the locator bar for Starling: every other player on the server shows as their head instead of a coloured dot. Based on the idea behind 
@@ -25,7 +25,7 @@ build is the `.smod` below — the old `.hnmod` is frozen at 1.0.0, see
 
 > **Releases:** grab the ready-built file from the [latest release](https://github.com/SkyeSlav/locator-heads/releases/latest) — no build needed. 
 `locator_heads-1.1.2.smod` is the Sunrise native build (SDK `814d486a`,
-game 26.3). It loads on Starling 0.9.1.
+game 26.3). It loads on Starling 0.9.2.
 
 - **Heads replace the dots** — no dot shows under a head, at any distance. Heads slide along the bar as you turn and shrink with distance the same way vanilla 
 does, and work for far away players too, not just ones close by.
