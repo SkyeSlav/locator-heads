@@ -4,9 +4,9 @@ version = "1.1.2"
 description = "Shows the heads of nearby players on the locator bar, with a compass, team-coloured borders and name options. An independent Rust reimplementation of Haage001's Locator Heads idea."
 authors = ["SkyeSlav"]
 license = "MIT"
-license_url = "https://github.com/SkyeSlav/horizon-locator-heads/blob/main/LICENSE"
-homepage = "https://github.com/SkyeSlav/horizon-locator-heads"
-issues = "https://github.com/SkyeSlav/horizon-locator-heads/issues"
+license_url = "https://github.com/SkyeSlav/locator-heads/blob/main/LICENSE"
+homepage = "https://github.com/SkyeSlav/locator-heads"
+issues = "https://github.com/SkyeSlav/locator-heads/issues"
 # A native mod: Rust in src/, compiled by `cargo sunrise-mod build` against the game build [native] pins, beside data/ and assets/.
 side = "client"
 api = "0.2"
